@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Store</title>
+    <link rel="stylesheet" href="style.css">
+</head><body><!-- Navbar -->
+<nav>
+
+    <div class="logo">
+        🛒 Tech Store
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#cart-section">Cart</a>
+        <a href="#contact">Contact</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+    </div>
+
+    <div class="nav-right">
+
+        <input
+            type="text"
+            id="searchBox"
+            placeholder="Search Products">
+
+        <button onclick="toggleTheme()">
+            🌙 Dark Mode
+        </button>
+      <button onclick="logout()">
+      Logout
+      </button>
+        <span class="cart-badge">
+            Cart (<span id="cartCount">0</span>)
+        </span>
+
+    </div>
+
+</nav>
+<h3 id="welcomeMessage"></h3>
+<!-- Hero Section -->
+<section class="hero" id="home">
+
+    <h1>Latest Tech Products</h1>
+
+    <p>
+        Best gadgets at affordable prices
+    </p>
+
+</section>
+
+<!-- Products Section -->
+<h2 class="section-title" id="products">
+    Featured Products
+</h2>
+
+<!-- Categories -->
+<div class="categories">
+
+    <button onclick="filterProducts('all')">
+        All
+    </button>
+
+    <button onclick="filterProducts('laptop')">
+        Laptops
+    </button>
+
+    <button onclick="filterProducts('phone')">
+        Phones
+    </button>
+
+    <button onclick="filterProducts('accessory')">
+        Accessories
+    </button>
+
+</div>
+
+<!-- Product Cards -->
+<div class="products">
+
+    <div class="card">
+        <img src="https://img.freepik.com/premium-photo/laptop-mockup-office-table-product-photography-wallpaper_1230902-13099.jpg?w=2000">
+        <h2><a href="product.html?name=Laptop">Laptop</a></h2>
+        <p class="price">₹50,000</p>
+        <p>⭐⭐⭐⭐⭐ (120 Reviews)</p>
+        <button onclick="addToCart('Laptop',50000)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.48ZFLluOZ-sE9u2KjUumXAHaHa?pid=Api&h=220&P=0">
+        <h2><a href="product.html?name=Phone">Phone</a></h2>
+        <p class="price">₹20,000</p>
+        <p>⭐⭐⭐⭐⭐ (98 Reviews)</p>
+        <button onclick="addToCart('Phone',20000)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.UOHEztQ3bZK2A4lJ5NYJFQHaHa?pid=Api&h=220&P=0">
+        <h2><a href="product.html?name=Headphones">Headphones</a></h2>
+        <p class="price">₹2,000</p>
+        <p>⭐⭐⭐⭐⭐ (75 Reviews)</p>
+        <button onclick="addToCart('Headphones',2000)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.VfDq7WmJ2p8K-OOP1NsLEQHaH6?pid=Api&h=220&P=0">
+        <h2><a href="product.html?name=SmartWatch">SmartWatch</a></h2>
+        <p class="price">₹4,000</p>
+        <p>⭐⭐⭐⭐⭐ (110 Reviews)</p>
+        <button onclick="addToCart('Smart Watch',4000)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://cdn.arstechnica.net/wp-content/uploads/2022/09/listing.jpeg">
+        <h2><a href="product.html?name=Keyboard">Keyboard</a></h2>
+        <p class="price">₹1,500</p>
+        <p>⭐⭐⭐⭐⭐ (65 Reviews)</p>
+        <button onclick="addToCart('Keyboard',1500)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.0-KIptBohQtxzXbKAKqUFAHaFM?pid=Api&h=220&P=0">
+        <h2><a href="product.html?name=Mouse">Mouse</a></h2>
+        <p class="price">₹800</p>
+        <p>⭐⭐⭐⭐⭐ (52 Reviews)</p>
+        <button onclick="addToCart('Mouse',800)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.Kcrud_fq-tSZEV0RV6FCNAHaHa?pid=Api&h=220&P=0">
+        <h2><a href="product.html?name=Speaker">Speaker</a></h2>
+        <p class="price">₹3,000</p>
+        <p>⭐⭐⭐⭐⭐ (87 Reviews)</p>
+        <button onclick="addToCart('Speaker',3000)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.QvNBJvPxNZU0qa_RfwPbIAHaFP?pid=Api&h=220&P=0">
+        <h2><a href="product.html?name=Tablet">Tablet</a></h2>
+        <p class="price">₹15,000</p>
+        <p>⭐⭐⭐⭐⭐ (95 Reviews)</p>
+        <button onclick="addToCart('Tablet',15000)">
+            Add To Cart
+        </button>
+    </div>
+
+</div>
+
+<!-- Cart Section -->
+<div class="cart-section" id="cart-section">
+
+    <h2>Shopping Cart</h2>
+
+    <ul id="cart"></ul>
+
+    <h3 id="totalPrice">
+        Total: ₹0
+    </h3>
+
+    <button
+        class="checkout-btn"
+        onclick="placeOrder()">
+        Proceed To Checkout
+    </button>
+
+</div>
+
+<!-- Toast -->
+<div id="toast" class="toast">
+    Product Added To Cart
+</div>
+
+<!-- Footer -->
+<footer id="contact">
+
+    <p>
+        © 2026 Tech Store | Built by Kanishka Aggarwal
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body></html>

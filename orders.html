@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Orders</title>
+</head>
+<body>
+
+<h1>All Orders</h1>
+
+<ul id="orders"></ul>
+
+<script>
+
+async function loadOrders(){
+
+const response =
+await fetch(
+"http://localhost:5000/orders"
+);
+
+const orders =
+await response.json();
+
+const list =
+document.getElementById("orders");
+
+orders.forEach(order=>{
+
+const li =
+document.createElement("li");
+
+li.innerHTML =
+JSON.stringify(order);
+
+list.appendChild(li);
+
+});
+
+}
+
+loadOrders();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,343 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f4f4;
+color:#333;
+}
+
+nav{
+background:#111827;
+color:white;
+padding:15px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.nav-right{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+#searchBox{
+padding:10px;
+border:none;
+border-radius:6px;
+width:220px;
+}
+
+.hero{
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+color:white;
+text-align:center;
+padding:70px 20px;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.section-title{
+text-align:center;
+margin:35px 0 20px;
+font-size:32px;
+}
+
+.categories{
+text-align:center;
+margin-bottom:25px;
+}
+
+.categories button{
+margin:5px;
+padding:10px 18px;
+border:none;
+border-radius:20px;
+cursor:pointer;
+}
+
+.products{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+padding:20px;
+}
+
+.card{
+background:white;
+width:280px;
+border-radius:12px;
+overflow:hidden;
+text-align:center;
+box-shadow:0 4px 15px rgba(0,0,0,0.15);
+transition:all 0.3s ease;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 15px 30px rgba(0,0,0,0.25);
+}
+
+.card img{
+width:100%;
+height:280px;
+object-fit:contain;
+background:white;
+padding:10px;
+}
+
+.card h2{
+margin-top:15px;
+}
+
+.price{
+font-size:24px;
+margin:10px;
+font-weight:bold;
+color:#2563eb;
+}
+
+button{
+padding:10px 18px;
+border:none;
+border-radius:6px;
+background:#2563eb;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+.cart-section{
+width:85%;
+margin:40px auto;
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.cart-item{
+margin-bottom:10px;
+}
+
+.remove-btn{
+background:#dc2626;
+margin-left:10px;
+}
+
+.checkout-btn{
+margin-top:20px;
+background:#16a34a;
+width:220px;
+}
+
+.checkout-btn:hover{
+background:#15803d;
+}
+
+.cart-badge{
+font-weight:bold;
+}
+
+.toast{
+position:fixed;
+top:20px;
+right:20px;
+background:#16a34a;
+color:white;
+padding:15px 20px;
+border-radius:8px;
+display:none;
+}
+
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+.dark{
+background:#111827;
+color:white;
+}
+
+.dark .card,
+.dark .cart-section{
+background:#1f2937;
+color:white;
+}
+
+.dark .price{
+color:#60a5fa;
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:10px;
+}
+
+#searchBox{
+    width:100%;
+}
+
+.hero h1{
+    font-size:30px;
+}
+
+.card{
+    width:90%;
+}
+
+}
+.nav-links{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#4da6ff;
+
+}
+/* Product Details Page */
+
+.product-details{
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.product-details img{
+    width: 350px;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.product-details h1{
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.product-details h2{
+    color: #007bff;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.product-details p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.product-details button{
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.product-details button:hover{
+    transform: scale(1.05);
+}
+/* Register & Login Page */
+
+.auth-container{
+    width: 400px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.auth-container h1{
+    margin-bottom: 20px;
+}
+
+.auth-container input{
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.auth-container button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #007bff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-container button:hover{
+    background: #0056b3;
+}
+
+.auth-container p{
+    margin-top: 15px;
+}
+
+.auth-container a{
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
